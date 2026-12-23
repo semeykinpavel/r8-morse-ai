@@ -1,0 +1,338 @@
+{
+  "model.onnx": {
+    "path": "model/model.onnx",
+    "sha256": "7a562a62294ecc8b1404c62685d5fef6163c2e86a4712c95f456282f95304e5e",
+    "bytes": 3629617,
+    "opset": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ir_version": 8,
+    "inputs": [
+      {
+        "name": "features",
+        "shape": [
+          1,
+          "frames",
+          99
+        ],
+        "dtype": "tensor(float)"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "logits",
+        "shape": [
+          "Addlogits_dim_0",
+          "frames",
+          58
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "key",
+        "shape": [
+          "Addlogits_dim_0",
+          "frames"
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "boundary",
+        "shape": [
+          "Addlogits_dim_0",
+          "frames",
+          4
+        ],
+        "dtype": "tensor(float)"
+      }
+    ]
+  },
+  "feature-projection.onnx": {
+    "path": "model/feature-projection.onnx",
+    "sha256": "c5b425b49f886a0df0538f9eb609e327c383326cb711d14306949ca3de2a2870",
+    "bytes": 52823,
+    "opset": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ir_version": 8,
+    "inputs": [
+      {
+        "name": "features",
+        "shape": [
+          1,
+          "frames",
+          99
+        ],
+        "dtype": "tensor(float)"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "projected",
+        "shape": [
+          1,
+          "frames",
+          128
+        ],
+        "dtype": "tensor(float)"
+      }
+    ]
+  },
+  "stateful-encoder.onnx": {
+    "path": "model/stateful-encoder.onnx",
+    "sha256": "255d96708e0260079f2d0a0fd7f59edeab3e76816dad024d4039884bbe47d4be",
+    "bytes": 3551010,
+    "opset": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ir_version": 8,
+    "inputs": [
+      {
+        "name": "context",
+        "shape": [
+          1,
+          "context_frames",
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_0",
+        "shape": [
+          1,
+          128,
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_1",
+        "shape": [
+          1,
+          128,
+          4
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_2",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      },
+      {
+        "name": "state_3",
+        "shape": [
+          1,
+          128,
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_4",
+        "shape": [
+          1,
+          128,
+          4
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_5",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      },
+      {
+        "name": "state_6",
+        "shape": [
+          1,
+          128,
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_7",
+        "shape": [
+          1,
+          128,
+          4
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_8",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      },
+      {
+        "name": "state_9",
+        "shape": [
+          1,
+          128,
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_10",
+        "shape": [
+          1,
+          128,
+          4
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "state_11",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "logits",
+        "shape": [
+          1,
+          "frames",
+          58
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "key",
+        "shape": [
+          1,
+          "frames"
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "boundary",
+        "shape": [
+          1,
+          "frames",
+          4
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_0",
+        "shape": [
+          1,
+          "Slicenext_state_0_dim_1",
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_1",
+        "shape": [
+          1,
+          128,
+          "Slicenext_state_1_dim_2"
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_2",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      },
+      {
+        "name": "next_state_3",
+        "shape": [
+          1,
+          "Slicenext_state_3_dim_1",
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_4",
+        "shape": [
+          1,
+          128,
+          "Slicenext_state_4_dim_2"
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_5",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      },
+      {
+        "name": "next_state_6",
+        "shape": [
+          1,
+          "Slicenext_state_6_dim_1",
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_7",
+        "shape": [
+          1,
+          128,
+          "Slicenext_state_7_dim_2"
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_8",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      },
+      {
+        "name": "next_state_9",
+        "shape": [
+          1,
+          "Slicenext_state_9_dim_1",
+          128
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_10",
+        "shape": [
+          1,
+          128,
+          "Slicenext_state_10_dim_2"
+        ],
+        "dtype": "tensor(float)"
+      },
+      {
+        "name": "next_state_11",
+        "shape": [
+          1
+        ],
+        "dtype": "tensor(int64)"
+      }
+    ]
+  }
+}

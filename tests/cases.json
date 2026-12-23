@@ -1,0 +1,2063 @@
+{
+  "af_plus8": {
+    "af_hz": 658,
+    "sample_rate": 48000,
+    "streaming_text": "CQ TEST",
+    "offline_text": "CQ TEST",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.96
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.84
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.1
+          },
+          {
+            "token": 21,
+            "frame": 231,
+            "time": 2.31,
+            "emitted": 2.4
+          },
+          {
+            "token": 6,
+            "frame": 251,
+            "time": 2.5100000000000002,
+            "emitted": 2.6
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.04
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.36
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.9682708333333333
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8316041666666667
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.096020833333333
+          },
+          {
+            "token": 21,
+            "frame": 231,
+            "time": 2.31,
+            "emitted": 2.390458333333333
+          },
+          {
+            "token": 6,
+            "frame": 251,
+            "time": 2.5100000000000002,
+            "emitted": 2.590104166666667
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.034
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.3699375
+          }
+        ],
+        "max_abs_logits": 1.33514404296875e-05
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 1.0114375
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8523333333333334
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.1691458333333333
+          },
+          {
+            "token": 21,
+            "frame": 231,
+            "time": 2.31,
+            "emitted": 2.4006875
+          },
+          {
+            "token": 6,
+            "frame": 251,
+            "time": 2.5100000000000002,
+            "emitted": 2.632229166666667
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.0953125
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.4007708333333335
+          }
+        ],
+        "max_abs_logits": 1.0013580322265625e-05
+      }
+    ],
+    "label": "CQ TEST"
+  },
+  "callsign": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "R8QAU",
+    "offline_text": "R8QAU",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 19,
+            "frame": 62,
+            "time": 0.62,
+            "emitted": 0.7
+          },
+          {
+            "token": 36,
+            "frame": 153,
+            "time": 1.53,
+            "emitted": 1.62
+          },
+          {
+            "token": 18,
+            "frame": 232,
+            "time": 2.32,
+            "emitted": 2.4
+          },
+          {
+            "token": 2,
+            "frame": 272,
+            "time": 2.72,
+            "emitted": 2.8
+          },
+          {
+            "token": 22,
+            "frame": 322,
+            "time": 3.22,
+            "emitted": 3.3
+          }
+        ],
+        "max_abs_logits": 9.5367431640625e-06
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 19,
+            "frame": 62,
+            "time": 0.62,
+            "emitted": 0.7151875
+          },
+          {
+            "token": 36,
+            "frame": 153,
+            "time": 1.53,
+            "emitted": 1.6118125
+          },
+          {
+            "token": 18,
+            "frame": 232,
+            "time": 2.32,
+            "emitted": 2.4004791666666665
+          },
+          {
+            "token": 2,
+            "frame": 272,
+            "time": 2.72,
+            "emitted": 2.8010625
+          },
+          {
+            "token": 22,
+            "frame": 322,
+            "time": 3.22,
+            "emitted": 3.3184375
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 19,
+            "frame": 62,
+            "time": 0.62,
+            "emitted": 0.7798958333333333
+          },
+          {
+            "token": 36,
+            "frame": 153,
+            "time": 1.53,
+            "emitted": 1.6207916666666666
+          },
+          {
+            "token": 18,
+            "frame": 232,
+            "time": 2.32,
+            "emitted": 2.4006875
+          },
+          {
+            "token": 2,
+            "frame": 272,
+            "time": 2.72,
+            "emitted": 2.863770833333333
+          },
+          {
+            "token": 22,
+            "frame": 322,
+            "time": 3.22,
+            "emitted": 3.3268541666666667
+          }
+        ],
+        "max_abs_logits": 9.5367431640625e-06
+      }
+    ],
+    "label": "R8QAU"
+  },
+  "clean": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "CQ TEST",
+    "offline_text": "CQ TEST",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.96
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.84
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.1
+          },
+          {
+            "token": 21,
+            "frame": 231,
+            "time": 2.31,
+            "emitted": 2.4
+          },
+          {
+            "token": 6,
+            "frame": 252,
+            "time": 2.52,
+            "emitted": 2.6
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.04
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.36
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.9682708333333333
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8316041666666667
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.096020833333333
+          },
+          {
+            "token": 21,
+            "frame": 231,
+            "time": 2.31,
+            "emitted": 2.390458333333333
+          },
+          {
+            "token": 6,
+            "frame": 252,
+            "time": 2.52,
+            "emitted": 2.6114375
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.034
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.3699375
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 1.0114375
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8523333333333334
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.1691458333333333
+          },
+          {
+            "token": 21,
+            "frame": 231,
+            "time": 2.31,
+            "emitted": 2.4006875
+          },
+          {
+            "token": 6,
+            "frame": 252,
+            "time": 2.52,
+            "emitted": 2.632229166666667
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.0953125
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.4007708333333335
+          }
+        ],
+        "max_abs_logits": 1.33514404296875e-05
+      }
+    ],
+    "label": "CQ TEST"
+  },
+  "fast40": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "CQ R8QAU",
+    "offline_text": "CQ R8QAU",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 58,
+            "time": 0.58,
+            "emitted": 0.66
+          },
+          {
+            "token": 18,
+            "frame": 106,
+            "time": 1.06,
+            "emitted": 1.14
+          },
+          {
+            "token": 1,
+            "frame": 117,
+            "time": 1.17,
+            "emitted": 1.26
+          },
+          {
+            "token": 19,
+            "frame": 148,
+            "time": 1.48,
+            "emitted": 1.56
+          },
+          {
+            "token": 36,
+            "frame": 202,
+            "time": 2.02,
+            "emitted": 2.1
+          },
+          {
+            "token": 18,
+            "frame": 250,
+            "time": 2.5,
+            "emitted": 2.58
+          },
+          {
+            "token": 2,
+            "frame": 273,
+            "time": 2.73,
+            "emitted": 2.82
+          },
+          {
+            "token": 22,
+            "frame": 304,
+            "time": 3.04,
+            "emitted": 3.12
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 58,
+            "time": 0.58,
+            "emitted": 0.6636875
+          },
+          {
+            "token": 18,
+            "frame": 106,
+            "time": 1.06,
+            "emitted": 1.1478958333333333
+          },
+          {
+            "token": 1,
+            "frame": 117,
+            "time": 1.17,
+            "emitted": 1.2527083333333333
+          },
+          {
+            "token": 19,
+            "frame": 148,
+            "time": 1.48,
+            "emitted": 1.5685
+          },
+          {
+            "token": 36,
+            "frame": 202,
+            "time": 2.02,
+            "emitted": 2.1060208333333335
+          },
+          {
+            "token": 18,
+            "frame": 250,
+            "time": 2.5,
+            "emitted": 2.5800833333333335
+          },
+          {
+            "token": 2,
+            "frame": 273,
+            "time": 2.73,
+            "emitted": 2.844375
+          },
+          {
+            "token": 22,
+            "frame": 304,
+            "time": 3.04,
+            "emitted": 3.1288125
+          }
+        ],
+        "max_abs_logits": 9.5367431640625e-06
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 58,
+            "time": 0.58,
+            "emitted": 0.694625
+          },
+          {
+            "token": 18,
+            "frame": 106,
+            "time": 1.06,
+            "emitted": 1.1577083333333333
+          },
+          {
+            "token": 1,
+            "frame": 117,
+            "time": 1.17,
+            "emitted": 1.38925
+          },
+          {
+            "token": 19,
+            "frame": 148,
+            "time": 1.48,
+            "emitted": 1.6207916666666666
+          },
+          {
+            "token": 36,
+            "frame": 202,
+            "time": 2.02,
+            "emitted": 2.1691458333333333
+          },
+          {
+            "token": 18,
+            "frame": 250,
+            "time": 2.5,
+            "emitted": 2.632229166666667
+          },
+          {
+            "token": 2,
+            "frame": 273,
+            "time": 2.73,
+            "emitted": 2.863770833333333
+          },
+          {
+            "token": 22,
+            "frame": 304,
+            "time": 3.04,
+            "emitted": 3.190770833333333
+          }
+        ],
+        "max_abs_logits": 8.58306884765625e-06
+      }
+    ],
+    "label": "CQ R8QAU"
+  },
+  "fast45": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "EST 599",
+    "offline_text": "EST 599",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 6,
+            "frame": 43,
+            "time": 0.43,
+            "emitted": 0.52
+          },
+          {
+            "token": 20,
+            "frame": 64,
+            "time": 0.64,
+            "emitted": 0.72
+          },
+          {
+            "token": 21,
+            "frame": 81,
+            "time": 0.81,
+            "emitted": 0.9
+          },
+          {
+            "token": 1,
+            "frame": 90,
+            "time": 0.9,
+            "emitted": 0.98
+          },
+          {
+            "token": 33,
+            "frame": 123,
+            "time": 1.23,
+            "emitted": 1.32
+          },
+          {
+            "token": 37,
+            "frame": 176,
+            "time": 1.76,
+            "emitted": 1.84
+          },
+          {
+            "token": 37,
+            "frame": 230,
+            "time": 2.3000000000000003,
+            "emitted": 2.38
+          }
+        ],
+        "max_abs_logits": 1.049041748046875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 6,
+            "frame": 43,
+            "time": 0.43,
+            "emitted": 0.5255625
+          },
+          {
+            "token": 20,
+            "frame": 64,
+            "time": 0.64,
+            "emitted": 0.7585
+          },
+          {
+            "token": 21,
+            "frame": 81,
+            "time": 0.81,
+            "emitted": 0.9048125
+          },
+          {
+            "token": 1,
+            "frame": 90,
+            "time": 0.9,
+            "emitted": 0.999625
+          },
+          {
+            "token": 33,
+            "frame": 123,
+            "time": 1.23,
+            "emitted": 1.327375
+          },
+          {
+            "token": 37,
+            "frame": 176,
+            "time": 1.76,
+            "emitted": 1.8529375
+          },
+          {
+            "token": 37,
+            "frame": 230,
+            "time": 2.3000000000000003,
+            "emitted": 2.3804583333333333
+          }
+        ],
+        "max_abs_logits": 9.5367431640625e-06
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 6,
+            "frame": 43,
+            "time": 0.43,
+            "emitted": 0.5483541666666667
+          },
+          {
+            "token": 20,
+            "frame": 64,
+            "time": 0.64,
+            "emitted": 0.7798958333333333
+          },
+          {
+            "token": 21,
+            "frame": 81,
+            "time": 0.81,
+            "emitted": 0.9261666666666667
+          },
+          {
+            "token": 1,
+            "frame": 90,
+            "time": 0.9,
+            "emitted": 1.0114375
+          },
+          {
+            "token": 33,
+            "frame": 123,
+            "time": 1.23,
+            "emitted": 1.38925
+          },
+          {
+            "token": 37,
+            "frame": 176,
+            "time": 1.76,
+            "emitted": 1.8523333333333334
+          },
+          {
+            "token": 37,
+            "frame": 230,
+            "time": 2.3000000000000003,
+            "emitted": 2.4006875
+          }
+        ],
+        "max_abs_logits": 9.5367431640625e-06
+      }
+    ],
+    "label": "TEST 599"
+  },
+  "messages": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "CQDE R8QAU",
+    "offline_text": "CQ DE R8QAU",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.96
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.84
+          },
+          {
+            "token": 5,
+            "frame": 354,
+            "time": 3.54,
+            "emitted": 3.62
+          },
+          {
+            "token": 6,
+            "frame": 376,
+            "time": 3.7600000000000002,
+            "emitted": 3.84
+          },
+          {
+            "token": 1,
+            "frame": 401,
+            "time": 4.01,
+            "emitted": 4.1
+          },
+          {
+            "token": 19,
+            "frame": 452,
+            "time": 4.5200000000000005,
+            "emitted": 4.6
+          },
+          {
+            "token": 36,
+            "frame": 550,
+            "time": 5.5,
+            "emitted": 5.58
+          },
+          {
+            "token": 18,
+            "frame": 637,
+            "time": 6.37,
+            "emitted": 6.46
+          },
+          {
+            "token": 2,
+            "frame": 681,
+            "time": 6.8100000000000005,
+            "emitted": 6.9
+          },
+          {
+            "token": 22,
+            "frame": 735,
+            "time": 7.3500000000000005,
+            "emitted": 7.44
+          }
+        ],
+        "max_abs_logits": 1.0967254638671875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.9682708333333333
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8316041666666667
+          },
+          {
+            "token": 5,
+            "frame": 354,
+            "time": 3.54,
+            "emitted": 3.6230208333333334
+          },
+          {
+            "token": 6,
+            "frame": 376,
+            "time": 3.7600000000000002,
+            "emitted": 3.844
+          },
+          {
+            "token": 1,
+            "frame": 401,
+            "time": 4.01,
+            "emitted": 4.097083333333333
+          },
+          {
+            "token": 19,
+            "frame": 452,
+            "time": 4.5200000000000005,
+            "emitted": 4.6025
+          },
+          {
+            "token": 36,
+            "frame": 550,
+            "time": 5.5,
+            "emitted": 5.5939375
+          },
+          {
+            "token": 18,
+            "frame": 637,
+            "time": 6.37,
+            "emitted": 6.457395833333333
+          },
+          {
+            "token": 2,
+            "frame": 681,
+            "time": 6.8100000000000005,
+            "emitted": 6.9213125
+          },
+          {
+            "token": 22,
+            "frame": 735,
+            "time": 7.3500000000000005,
+            "emitted": 7.446875
+          }
+        ],
+        "max_abs_logits": 1.52587890625e-05
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 1.0114375
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8523333333333334
+          },
+          {
+            "token": 5,
+            "frame": 354,
+            "time": 3.54,
+            "emitted": 3.7046666666666668
+          },
+          {
+            "token": 6,
+            "frame": 376,
+            "time": 3.7600000000000002,
+            "emitted": 3.9362083333333335
+          },
+          {
+            "token": 1,
+            "frame": 401,
+            "time": 4.01,
+            "emitted": 4.16775
+          },
+          {
+            "token": 19,
+            "frame": 452,
+            "time": 4.5200000000000005,
+            "emitted": 4.630833333333333
+          },
+          {
+            "token": 36,
+            "frame": 550,
+            "time": 5.5,
+            "emitted": 5.642270833333333
+          },
+          {
+            "token": 18,
+            "frame": 637,
+            "time": 6.37,
+            "emitted": 6.4831666666666665
+          },
+          {
+            "token": 2,
+            "frame": 681,
+            "time": 6.8100000000000005,
+            "emitted": 6.94625
+          },
+          {
+            "token": 22,
+            "frame": 735,
+            "time": 7.3500000000000005,
+            "emitted": 7.47275
+          }
+        ],
+        "max_abs_logits": 1.33514404296875e-05
+      }
+    ],
+    "label": "CQ / DE R8QAU"
+  },
+  "ordinary": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "DE R8QAU",
+    "offline_text": "DE R8QAU",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 5,
+            "frame": 60,
+            "time": 0.6,
+            "emitted": 0.68
+          },
+          {
+            "token": 6,
+            "frame": 80,
+            "time": 0.8,
+            "emitted": 0.88
+          },
+          {
+            "token": 1,
+            "frame": 103,
+            "time": 1.03,
+            "emitted": 1.12
+          },
+          {
+            "token": 19,
+            "frame": 147,
+            "time": 1.47,
+            "emitted": 1.56
+          },
+          {
+            "token": 36,
+            "frame": 234,
+            "time": 2.34,
+            "emitted": 2.42
+          },
+          {
+            "token": 18,
+            "frame": 310,
+            "time": 3.1,
+            "emitted": 3.18
+          },
+          {
+            "token": 2,
+            "frame": 349,
+            "time": 3.49,
+            "emitted": 3.58
+          },
+          {
+            "token": 22,
+            "frame": 397,
+            "time": 3.97,
+            "emitted": 4.06
+          }
+        ],
+        "max_abs_logits": 8.58306884765625e-06
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 5,
+            "frame": 60,
+            "time": 0.6,
+            "emitted": 0.6838333333333333
+          },
+          {
+            "token": 6,
+            "frame": 80,
+            "time": 0.8,
+            "emitted": 0.8834791666666667
+          },
+          {
+            "token": 1,
+            "frame": 103,
+            "time": 1.03,
+            "emitted": 1.13775
+          },
+          {
+            "token": 19,
+            "frame": 147,
+            "time": 1.47,
+            "emitted": 1.5685
+          },
+          {
+            "token": 36,
+            "frame": 234,
+            "time": 2.34,
+            "emitted": 2.4218125
+          },
+          {
+            "token": 18,
+            "frame": 310,
+            "time": 3.1,
+            "emitted": 3.1803125
+          },
+          {
+            "token": 2,
+            "frame": 349,
+            "time": 3.49,
+            "emitted": 3.602875
+          },
+          {
+            "token": 22,
+            "frame": 397,
+            "time": 3.97,
+            "emitted": 4.0769375
+          }
+        ],
+        "max_abs_logits": 1.0013580322265625e-05
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 5,
+            "frame": 60,
+            "time": 0.6,
+            "emitted": 0.694625
+          },
+          {
+            "token": 6,
+            "frame": 80,
+            "time": 0.8,
+            "emitted": 0.9261666666666667
+          },
+          {
+            "token": 1,
+            "frame": 103,
+            "time": 1.03,
+            "emitted": 1.1577083333333333
+          },
+          {
+            "token": 19,
+            "frame": 147,
+            "time": 1.47,
+            "emitted": 1.6207916666666666
+          },
+          {
+            "token": 36,
+            "frame": 234,
+            "time": 2.34,
+            "emitted": 2.5469583333333334
+          },
+          {
+            "token": 18,
+            "frame": 310,
+            "time": 3.1,
+            "emitted": 3.2415833333333333
+          },
+          {
+            "token": 2,
+            "frame": 349,
+            "time": 3.49,
+            "emitted": 3.7046666666666668
+          },
+          {
+            "token": 22,
+            "frame": 397,
+            "time": 3.97,
+            "emitted": 4.096770833333333
+          }
+        ],
+        "max_abs_logits": 9.5367431640625e-06
+      }
+    ],
+    "label": "DE R8QAU"
+  },
+  "qrm": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "CQ TEST",
+    "offline_text": "CQ TEST",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.96
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.84
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.1
+          },
+          {
+            "token": 21,
+            "frame": 230,
+            "time": 2.3000000000000003,
+            "emitted": 2.38
+          },
+          {
+            "token": 6,
+            "frame": 251,
+            "time": 2.5100000000000002,
+            "emitted": 2.6
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.04
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.36
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 0.9682708333333333
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8316041666666667
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.096020833333333
+          },
+          {
+            "token": 21,
+            "frame": 230,
+            "time": 2.3000000000000003,
+            "emitted": 2.3804583333333333
+          },
+          {
+            "token": 6,
+            "frame": 251,
+            "time": 2.5100000000000002,
+            "emitted": 2.590104166666667
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.034
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.3699375
+          }
+        ],
+        "max_abs_logits": 8.58306884765625e-06
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 88,
+            "time": 0.88,
+            "emitted": 1.0114375
+          },
+          {
+            "token": 18,
+            "frame": 175,
+            "time": 1.75,
+            "emitted": 1.8523333333333334
+          },
+          {
+            "token": 1,
+            "frame": 201,
+            "time": 2.0100000000000002,
+            "emitted": 2.1691458333333333
+          },
+          {
+            "token": 21,
+            "frame": 230,
+            "time": 2.3000000000000003,
+            "emitted": 2.4006875
+          },
+          {
+            "token": 6,
+            "frame": 251,
+            "time": 2.5100000000000002,
+            "emitted": 2.632229166666667
+          },
+          {
+            "token": 20,
+            "frame": 295,
+            "time": 2.95,
+            "emitted": 3.0953125
+          },
+          {
+            "token": 21,
+            "frame": 328,
+            "time": 3.2800000000000002,
+            "emitted": 3.4007708333333335
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      }
+    ],
+    "label": "CQ TEST"
+  },
+  "qrm_only": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "",
+    "offline_text": "",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [],
+        "max_abs_logits": 9.5367431640625e-06
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [],
+        "max_abs_logits": 7.62939453125e-06
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [],
+        "max_abs_logits": 9.5367431640625e-06
+      }
+    ],
+    "label": ""
+  },
+  "repeat": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "EEE TS55H",
+    "offline_text": "EEE TS55H",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 6,
+            "frame": 33,
+            "time": 0.33,
+            "emitted": 0.42
+          },
+          {
+            "token": 6,
+            "frame": 54,
+            "time": 0.54,
+            "emitted": 0.62
+          },
+          {
+            "token": 6,
+            "frame": 76,
+            "time": 0.76,
+            "emitted": 0.84
+          },
+          {
+            "token": 1,
+            "frame": 102,
+            "time": 1.02,
+            "emitted": 1.1
+          },
+          {
+            "token": 21,
+            "frame": 132,
+            "time": 1.32,
+            "emitted": 1.4
+          },
+          {
+            "token": 20,
+            "frame": 207,
+            "time": 2.07,
+            "emitted": 2.16
+          },
+          {
+            "token": 33,
+            "frame": 284,
+            "time": 2.84,
+            "emitted": 2.92
+          },
+          {
+            "token": 33,
+            "frame": 350,
+            "time": 3.5,
+            "emitted": 3.58
+          },
+          {
+            "token": 9,
+            "frame": 416,
+            "time": 4.16,
+            "emitted": 4.24
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 6,
+            "frame": 33,
+            "time": 0.33,
+            "emitted": 0.43075
+          },
+          {
+            "token": 6,
+            "frame": 54,
+            "time": 0.54,
+            "emitted": 0.620375
+          },
+          {
+            "token": 6,
+            "frame": 76,
+            "time": 0.76,
+            "emitted": 0.8533125
+          },
+          {
+            "token": 1,
+            "frame": 102,
+            "time": 1.02,
+            "emitted": 1.13775
+          },
+          {
+            "token": 21,
+            "frame": 132,
+            "time": 1.32,
+            "emitted": 1.4221875
+          },
+          {
+            "token": 20,
+            "frame": 207,
+            "time": 2.07,
+            "emitted": 2.1806875
+          },
+          {
+            "token": 33,
+            "frame": 284,
+            "time": 2.84,
+            "emitted": 2.9391875
+          },
+          {
+            "token": 33,
+            "frame": 350,
+            "time": 3.5,
+            "emitted": 3.602875
+          },
+          {
+            "token": 9,
+            "frame": 416,
+            "time": 4.16,
+            "emitted": 4.2665625
+          }
+        ],
+        "max_abs_logits": 1.33514404296875e-05
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 6,
+            "frame": 33,
+            "time": 0.33,
+            "emitted": 0.46308333333333335
+          },
+          {
+            "token": 6,
+            "frame": 54,
+            "time": 0.54,
+            "emitted": 0.694625
+          },
+          {
+            "token": 6,
+            "frame": 76,
+            "time": 0.76,
+            "emitted": 0.9261666666666667
+          },
+          {
+            "token": 1,
+            "frame": 102,
+            "time": 1.02,
+            "emitted": 1.1577083333333333
+          },
+          {
+            "token": 21,
+            "frame": 132,
+            "time": 1.32,
+            "emitted": 1.4745208333333333
+          },
+          {
+            "token": 20,
+            "frame": 207,
+            "time": 2.07,
+            "emitted": 2.1691458333333333
+          },
+          {
+            "token": 33,
+            "frame": 284,
+            "time": 2.84,
+            "emitted": 3.0100416666666665
+          },
+          {
+            "token": 33,
+            "frame": 350,
+            "time": 3.5,
+            "emitted": 3.7046666666666668
+          },
+          {
+            "token": 9,
+            "frame": 416,
+            "time": 4.16,
+            "emitted": 4.253020833333333
+          }
+        ],
+        "max_abs_logits": 1.33514404296875e-05
+      }
+    ],
+    "label": "EEE TTT 555"
+  },
+  "spaces": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "CQ CQ DE R8QAU",
+    "offline_text": "CQ CQ DE R8QAU",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 80,
+            "time": 0.8,
+            "emitted": 0.88
+          },
+          {
+            "token": 18,
+            "frame": 157,
+            "time": 1.57,
+            "emitted": 1.66
+          },
+          {
+            "token": 1,
+            "frame": 178,
+            "time": 1.78,
+            "emitted": 1.86
+          },
+          {
+            "token": 4,
+            "frame": 243,
+            "time": 2.43,
+            "emitted": 2.52
+          },
+          {
+            "token": 18,
+            "frame": 320,
+            "time": 3.2,
+            "emitted": 3.28
+          },
+          {
+            "token": 1,
+            "frame": 341,
+            "time": 3.41,
+            "emitted": 3.5
+          },
+          {
+            "token": 5,
+            "frame": 387,
+            "time": 3.87,
+            "emitted": 3.96
+          },
+          {
+            "token": 6,
+            "frame": 406,
+            "time": 4.0600000000000005,
+            "emitted": 4.14
+          },
+          {
+            "token": 1,
+            "frame": 428,
+            "time": 4.28,
+            "emitted": 4.36
+          },
+          {
+            "token": 19,
+            "frame": 473,
+            "time": 4.73,
+            "emitted": 4.82
+          },
+          {
+            "token": 36,
+            "frame": 560,
+            "time": 5.6000000000000005,
+            "emitted": 5.68
+          },
+          {
+            "token": 18,
+            "frame": 637,
+            "time": 6.37,
+            "emitted": 6.46
+          },
+          {
+            "token": 2,
+            "frame": 675,
+            "time": 6.75,
+            "emitted": 6.84
+          },
+          {
+            "token": 22,
+            "frame": 723,
+            "time": 7.23,
+            "emitted": 7.32
+          }
+        ],
+        "max_abs_logits": 1.049041748046875e-05
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 80,
+            "time": 0.8,
+            "emitted": 0.8834791666666667
+          },
+          {
+            "token": 18,
+            "frame": 157,
+            "time": 1.57,
+            "emitted": 1.6633125
+          },
+          {
+            "token": 1,
+            "frame": 178,
+            "time": 1.78,
+            "emitted": 1.89625
+          },
+          {
+            "token": 4,
+            "frame": 243,
+            "time": 2.43,
+            "emitted": 2.516625
+          },
+          {
+            "token": 18,
+            "frame": 320,
+            "time": 3.2,
+            "emitted": 3.3184375
+          },
+          {
+            "token": 1,
+            "frame": 341,
+            "time": 3.41,
+            "emitted": 3.5080625
+          },
+          {
+            "token": 5,
+            "frame": 387,
+            "time": 3.87,
+            "emitted": 3.982125
+          },
+          {
+            "token": 6,
+            "frame": 406,
+            "time": 4.0600000000000005,
+            "emitted": 4.17175
+          },
+          {
+            "token": 1,
+            "frame": 428,
+            "time": 4.28,
+            "emitted": 4.361375
+          },
+          {
+            "token": 19,
+            "frame": 473,
+            "time": 4.73,
+            "emitted": 4.8354375
+          },
+          {
+            "token": 36,
+            "frame": 560,
+            "time": 5.6000000000000005,
+            "emitted": 5.68875
+          },
+          {
+            "token": 18,
+            "frame": 637,
+            "time": 6.37,
+            "emitted": 6.457395833333333
+          },
+          {
+            "token": 2,
+            "frame": 675,
+            "time": 6.75,
+            "emitted": 6.836645833333334
+          },
+          {
+            "token": 22,
+            "frame": 723,
+            "time": 7.23,
+            "emitted": 7.310708333333333
+          }
+        ],
+        "max_abs_logits": 1.239776611328125e-05
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 4,
+            "frame": 80,
+            "time": 0.8,
+            "emitted": 0.9261666666666667
+          },
+          {
+            "token": 18,
+            "frame": 157,
+            "time": 1.57,
+            "emitted": 1.7060625
+          },
+          {
+            "token": 1,
+            "frame": 178,
+            "time": 1.78,
+            "emitted": 1.9376041666666666
+          },
+          {
+            "token": 4,
+            "frame": 243,
+            "time": 2.43,
+            "emitted": 2.5469583333333334
+          },
+          {
+            "token": 18,
+            "frame": 320,
+            "time": 3.2,
+            "emitted": 3.3268541666666667
+          },
+          {
+            "token": 1,
+            "frame": 341,
+            "time": 3.41,
+            "emitted": 3.5583958333333334
+          },
+          {
+            "token": 5,
+            "frame": 387,
+            "time": 3.87,
+            "emitted": 4.0214791666666665
+          },
+          {
+            "token": 6,
+            "frame": 406,
+            "time": 4.0600000000000005,
+            "emitted": 4.16775
+          },
+          {
+            "token": 1,
+            "frame": 428,
+            "time": 4.28,
+            "emitted": 4.399291666666667
+          },
+          {
+            "token": 19,
+            "frame": 473,
+            "time": 4.73,
+            "emitted": 4.862375
+          },
+          {
+            "token": 36,
+            "frame": 560,
+            "time": 5.6000000000000005,
+            "emitted": 5.788541666666666
+          },
+          {
+            "token": 18,
+            "frame": 637,
+            "time": 6.37,
+            "emitted": 6.4831666666666665
+          },
+          {
+            "token": 2,
+            "frame": 675,
+            "time": 6.75,
+            "emitted": 6.94625
+          },
+          {
+            "token": 22,
+            "frame": 723,
+            "time": 7.23,
+            "emitted": 7.3607708333333335
+          }
+        ],
+        "max_abs_logits": 1.1444091796875e-05
+      }
+    ],
+    "label": "CQ CQ DE R8QAU"
+  },
+  "weak": {
+    "af_hz": 650,
+    "sample_rate": 48000,
+    "streaming_text": "QTE4",
+    "offline_text": "QTE4",
+    "schedules": [
+      {
+        "block_samples": [
+          960
+        ],
+        "events": [
+          {
+            "token": 18,
+            "frame": 174,
+            "time": 1.74,
+            "emitted": 1.82
+          },
+          {
+            "token": 21,
+            "frame": 228,
+            "time": 2.2800000000000002,
+            "emitted": 2.36
+          },
+          {
+            "token": 6,
+            "frame": 252,
+            "time": 2.52,
+            "emitted": 2.6
+          },
+          {
+            "token": 32,
+            "frame": 330,
+            "time": 3.3000000000000003,
+            "emitted": 3.38
+          }
+        ],
+        "max_abs_logits": 8.58306884765625e-06
+      },
+      {
+        "block_samples": [
+          1,
+          7,
+          479,
+          480,
+          481,
+          1024,
+          31,
+          2048
+        ],
+        "events": [
+          {
+            "token": 18,
+            "frame": 174,
+            "time": 1.74,
+            "emitted": 1.8215833333333333
+          },
+          {
+            "token": 21,
+            "frame": 228,
+            "time": 2.2800000000000002,
+            "emitted": 2.3703125
+          },
+          {
+            "token": 6,
+            "frame": 252,
+            "time": 2.52,
+            "emitted": 2.6114375
+          },
+          {
+            "token": 32,
+            "frame": 330,
+            "time": 3.3000000000000003,
+            "emitted": 3.4007708333333335
+          }
+        ],
+        "max_abs_logits": 8.58306884765625e-06
+      },
+      {
+        "block_samples": [
+          4093,
+          17,
+          3,
+          7001
+        ],
+        "events": [
+          {
+            "token": 18,
+            "frame": 174,
+            "time": 1.74,
+            "emitted": 1.8523333333333334
+          },
+          {
+            "token": 21,
+            "frame": 228,
+            "time": 2.2800000000000002,
+            "emitted": 2.4006875
+          },
+          {
+            "token": 6,
+            "frame": 252,
+            "time": 2.52,
+            "emitted": 2.632229166666667
+          },
+          {
+            "token": 32,
+            "frame": 330,
+            "time": 3.3000000000000003,
+            "emitted": 3.4007708333333335
+          }
+        ],
+        "max_abs_logits": 9.5367431640625e-06
+      }
+    ],
+    "label": "CQ TEST"
+  }
+}

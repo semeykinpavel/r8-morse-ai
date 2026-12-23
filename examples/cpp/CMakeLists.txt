@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.18)
+project(r8_example LANGUAGES CXX)
+set(ORT_ROOT "" CACHE PATH "Unpacked ONNX Runtime CPU SDK")
+find_path(ORT_INCLUDE onnxruntime_cxx_api.h HINTS "${ORT_ROOT}/include" REQUIRED)
+find_library(ORT_LIBRARY onnxruntime HINTS "${ORT_ROOT}/lib" REQUIRED)
+add_executable(r8 main.cpp)
+target_compile_features(r8 PRIVATE cxx_std_17)
+target_include_directories(r8 PRIVATE "${ORT_INCLUDE}")
+target_link_libraries(r8 PRIVATE "${ORT_LIBRARY}")
+if(WIN32)
+    add_custom_command(TARGET r8 POST_BUILD COMMAND ${CMAKE_COMMAND} -E copy_if_different
+        "${ORT_ROOT}/lib/onnxruntime.dll" "$<TARGET_FILE_DIR:r8>")
+endif()
